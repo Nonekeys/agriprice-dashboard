@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <title>AgriPrice</title>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&family=Noto+Sans:wght@400;500;700;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <style type="text/tailwindcss">
+    :root {
+      --primary-50: #f0fdf4;
+      --primary-100: #dcfce7;
+      --primary-200: #bbf7d0;
+      --primary-300: #86efac;
+      --primary-400: #4ade80;
+      --primary-500: #22c55e;
+      --primary-600: #16a34a;
+      --primary-700: #15803d;
+      --primary-800: #166534;
+      --primary-900: #14532d;
+      --primary-950: #052e16;
+      --secondary-50: #fafafa;
+      --secondary-100: #f4f4f5;
+      --secondary-200: #e4e4e7;
+      --secondary-300: #d4d4d8;
+      --secondary-400: #a1a1aa;
+      --secondary-500: #71717a;
+      --secondary-600: #52525b;
+      --secondary-700: #3f3f46;
+      --secondary-800: #27272a;
+      --secondary-900: #18181b;
+      --secondary-950: #09090b;
+    }
+  </style>
+</head>
+<body class="bg-secondary-50 text-secondary-900" style='font-family: Manrope, "Noto Sans", sans-serif;'>
+  <div class="relative flex min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+    <div class="layout-container flex h-full grow flex-col">
+      <header class="flex items-center justify-between whitespace-nowrap border-b border-secondary-200 px-10 py-3">
+        <div class="flex items-center gap-8">
+          <div class="flex items-center gap-3 text-primary-700">
+            <span class="material-symbols-outlined text-4xl"> agriculture </span>
+            <h1 class="text-secondary-900 text-xl font-bold">AgriPrice</h1>
+          </div>
+          <nav class="hidden md:flex items-center gap-8">
+            <a class="text-secondary-600 hover:text-primary-600 text-sm font-medium" href="#">Market</a>
+            <a class="text-secondary-600 hover:text-primary-600 text-sm font-medium" href="#">Commodities</a>
+            <a class="text-secondary-600 hover:text-primary-600 text-sm font-medium" href="#">News</a>
+            <a class="text-secondary-600 hover:text-primary-600 text-sm font-medium" href="#">About</a>
+          </nav>
+        </div>
+        <div class="flex items-center gap-4">
+          <label class="relative hidden lg:block">
+            <span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-secondary-500"> search </span>
+            <input class="form-input w-full min-w-40 max-w-64 rounded-md border-secondary-300 bg-white pl-10 pr-4 py-2 text-sm text-secondary-700 placeholder:text-secondary-400 focus:border-primary-500 focus:ring-primary-500" placeholder="Search" value=""/>
+          </label>
+          <button class="relative rounded-md p-2 text-secondary-500 hover:bg-secondary-100 hover:text-primary-600">
+            <span class="material-symbols-outlined"> notifications </span>
+            <span class="absolute top-1.5 right-1.5 h-2 w-2 rounded-full bg-primary-500"></span>
+          </button>
+          <button>
+            <div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBDKTpjSbsNcDTmdgBZbBS99pxrSS3StJrtvBYZ81B_OfOF3-0dBJMZslP_ZVFP9YA1LblSRs-IiknhFmOIQjYdyT_nvSmv-bLe1skrbvnXmCFCf3gJmE0F-dktCwPgQSknUQwiEXCFJXRfSnXdsH_yoHuTQ20xmpFo2qnkLBba_cV0NZ5qe4gePq5GPuARGsomOUMffVnCzyTkU1kxG_vUJoSxk0roXxCALUhpQNvfdA_GaT-6Jofbx3u-fSiJyEbuwEnEVlti-nU");'></div>
+          </button>
+        </div>
+      </header>
+      <main class="flex-1 px-4 sm:px-6 lg:px-8 py-8">
+        <div class="max-w-7xl mx-auto">
+          <div class="mb-6">
+            <p class="text-sm text-secondary-500">
+              <a class="hover:text-primary-600" href="#">Commodities</a>
+              <span class="mx-2">/</span>
+              <span class="text-secondary-700">Maize</span>
+            </p>
+          </div>
+          <div class="mb-8">
+            <h1 class="text-4xl font-bold text-secondary-900">Maize Prices in Lagos</h1>
+            <p class="text-sm text-secondary-500 mt-1">Updated 2 hours ago</p>
+          </div>
+          <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+            <div class="lg:col-span-2">
+              <div class="bg-white rounded-lg shadow-sm p-6">
+                <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between mb-4">
+                  <div>
+                    <p class="text-sm text-secondary-500">Historical Price Data</p>
+                    <p class="text-4xl font-bold text-secondary-900 mt-1">₦180,000</p>
+                    <div class="flex items-center gap-2 mt-1">
+                      <p class="text-sm text-secondary-500">Last 12 Months</p>
+                      <div class="flex items-center text-sm font-medium text-green-600">
+                        <span class="material-symbols-outlined text-base">arrow_upward</span>
+                        <span>5%</span>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="flex items-center gap-2 mt-4 sm:mt-0">
+                    <button class="px-3 py-1 text-sm font-medium rounded-md bg-primary-100 text-primary-700">1M</button>
+                    <button class="px-3 py-1 text-sm font-medium rounded-md hover:bg-secondary-100 text-secondary-600">6M</button>
+                    <button class="px-3 py-1 text-sm font-medium rounded-md hover:bg-secondary-100 text-secondary-600">1Y</button>
+                    <button class="px-3 py-1 text-sm font-medium rounded-md hover:bg-secondary-100 text-secondary-600">All</button>
+                  </div>
+                </div>
+                <div class="h-80">
+                  <svg fill="none" height="100%" preserveAspectRatio="none" viewBox="0 0 478 150" width="100%" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M0 109C18.1538 109 18.1538 21 36.3077 21C54.4615 21 54.4615 41 72.6154 41C90.7692 41 90.7692 93 108.923 93C127.077 93 127.077 33 145.231 33C163.385 33 163.385 101 181.538 101C199.692 101 199.692 61 217.846 61C236 61 236 45 254.154 45C272.308 45 272.308 121 290.462 121C308.615 121 308.615 149 326.769 149C344.923 149 344.923 1 363.077 1C381.231 1 381.231 81 399.385 81C417.538 81 417.538 129 435.692 129C453.846 129 453.846 25 472 25V149H0V109Z" fill="url(#priceChartGradient)"></path>
+                    <path d="M0 109C18.1538 109 18.1538 21 36.3077 21C54.4615 21 54.4615 41 72.6154 41C90.7692 41 90.7692 93 108.923 93C127.077 93 127.077 33 145.231 33C163.385 33 163.385 101 181.538 101C199.692 101 199.692 61 217.846 61C236 61 236 45 254.154 45C272.308 45 272.308 121 290.462 121C308.615 121 308.615 149 326.769 149C344.923 149 344.923 1 363.077 1C381.231 1 381.231 81 399.385 81C417.538 81 417.538 129 435.692 129C453.846 129 453.846 25 472 25" stroke="var(--primary-600)" stroke-linecap="round" stroke-width="2"></path>
+                    <defs>
+                      <linearGradient gradientUnits="userSpaceOnUse" id="priceChartGradient" x1="236" x2="236" y1="1" y2="149">
+                        <stop stop-color="var(--primary-200)"></stop>
+                        <stop offset="1" stop-color="var(--primary-200)" stop-opacity="0"></stop>
+                      </linearGradient>
+                    </defs>
+                  </svg>
+                </div>
+                <div class="flex justify-between text-xs text-secondary-500 mt-2">
+                  <span>Jan</span><span>Feb</span><span>Mar</span><span>Apr</span><span>May</span><span>Jun</span><span>Jul</span><span>Aug</span><span>Sep</span><span>Oct</span><span>Nov</span><span>Dec</span>
+                </div>
+              </div>
+            </div>
+            <div class="space-y-6">
+              <h2 class="text-2xl font-bold text-secondary-900">Key Statistics</h2>
+              <div class="bg-white rounded-lg shadow-sm p-6 space-y-4">
+                <div class="flex items-center justify-between">
+                  <p class="text-sm text-secondary-600">Average Price</p>
+                  <p class="text-lg font-semibold text-secondary-800">₦175,000</p>
+                </div>
+                <div class="flex items-center justify-between">
+                  <p class="text-sm text-secondary-600">Minimum Price</p>
+                  <p class="text-lg font-semibold text-secondary-800">₦160,000</p>
+                </div>
+                <div class="flex items-center justify-between">
+                  <p class="text-sm text-secondary-600">Maximum Price</p>
+                  <p class="text-lg font-semibold text-secondary-800">₦190,000</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="mt-12">
+            <h2 class="text-2xl font-bold text-secondary-900 mb-6">Related News</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+              <div class="bg-white rounded-lg shadow-sm overflow-hidden group">
+                <div class="w-full h-48 bg-center bg-no-repeat bg-cover" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDsS52CNFVvawNaeTwDJ7BO4OHYhvOVLQr_0qxiBZL6zZ7rqKhKwBsF40LT2RUr3gVriaRWZFKU9CczCHSzs8JY43sptFazYiVwmXhrac1jGI1ZoIoQ7nqBX8lFG439LhJcY13VRDfasbLFNZA2cZFm7KvOsFXioLknkR8LX3uREzKVrADDOfyzz1wg4Gb2XC04NjeCK8Pl2n8TL45FIQe8Fd4hzWwSPoelJb290CiQrsD99Xc8G8KjhopJPvUTBf17E1ePSDanh7w");'></div>
+                <div class="p-6">
+                  <h3 class="text-lg font-bold text-secondary-900 group-hover:text-primary-600">Maize Harvest Expected to Boost Supply</h3>
+                  <p class="text-sm text-secondary-600 mt-2">
+                    Recent reports indicate a promising maize harvest, potentially leading to increased supply and price stabilization in the coming months.
+                  </p>
+                </div>
+              </div>
+              <div class="bg-white rounded-lg shadow-sm overflow-hidden group">
+                <div class="w-full h-48 bg-center bg-no-repeat bg-cover" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBKrAP_H8_bVc4pKzLVkrfu3Q2yb4dh-iPsMuPJhKJvvjnnAOc63JjYnjZGuM3a0pACi-TGF1KNB-KYV4aOqRyH69rKujjrV2Rzh-88FqLNfQ95qDAgJ0q1CbMlE2YoefGBWDRKuAeTgul6O-79ust8ZWN-XpTJUntfzwpBCwU8KmqSZJPLP_GNxLfHGeAgltLz4WZSWYdEjHM0L94_7Ows2WJZHOvivn0WBGuoDVjaAgGnVnEGFaZwyaqEgixCtHwf3_aa-jzEeJA");'></div>
+                <div class="p-6">
+                  <h3 class="text-lg font-bold text-secondary-900 group-hover:text-primary-600">Government Initiatives Support Maize Farmers</h3>
+                  <p class="text-sm text-secondary-600 mt-2">
+                    The government has launched several initiatives aimed at supporting maize farmers, including subsidized inputs and improved access to credit.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </main>
+    </div>
+  </div>
+</body>
+                  </html>
